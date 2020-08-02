@@ -1,0 +1,1 @@
+Hello and welcome to the Winter Wikipedia! At this time the documentation to Winter has been lost, until it is recovered back again please open the ticket if you have any questions or want to report a problem, and we will help you out!

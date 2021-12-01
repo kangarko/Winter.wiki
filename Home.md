@@ -60,7 +60,9 @@ Each unique player can however loot the chest only once.
 
 There are four ways to create a Dated Chest:
 
-1. WHOLE DAY: Place [Dated] on the first line and then month and day in the DD.MM format on the second line. Leave other sign lines empty. This chest will only be available during the given day in the given month.
+### 1. Accessible the entire day
+
+Place [Dated] on the first line and then month and day in the DD.MM format on the second line. Leave other sign lines empty. This chest will only be available during the given day in the given month.
 
 ````
 [Dated]
@@ -69,7 +71,9 @@ empty
 empty
 ````
 
-2. TIME IN A DAY: Similar to above, but specify the time in hours and seconds in the HH:SS format, when the chest should be accessible in the given day. Leave the forth line empty.
+### 2. Accessible within a time in a day
+
+Similar to above, but specify the time in hours and seconds in the HH:SS format, when the chest should be accessible in the given day. Leave the forth line empty.
 
 ````
 [Dated]
@@ -78,7 +82,9 @@ empty
 empty
 ````
 
-3. DATE RANGE: See 1), however place two dates here separated by "-" to make the chest accessible between the given days, including the given days. Leave 3rd and 4th lines empty.
+### 3. Accessible between days
+
+See 1), however place two dates here separated by "-" to make the chest accessible between the given days, including the given days. Leave 3rd and 4th lines empty.
 
 ````
 [Dated]
@@ -87,7 +93,9 @@ empty
 empty
 ````
 
-4. DATE RANGE WITH TIME: See 2) and 3). Makes chest accessible between (and including on) the given days, but only with the given time range. Leave 4th line empty.
+### 4. Accessible between days and times
+
+See 2) and 3). Makes chest accessible between (and including on) the given days, but only with the given time range. Leave 4th line empty.
 
 ````
 [Dated]
@@ -100,7 +108,9 @@ empty
 
 Infinite chest that can be looted over and over again, but players must wait the given duration between each opens. There are two kinds of timed chests:
 
-1. Unlimited: Place [Timed] on the first line, then a date interval such as "60m" for 60 minutes or "20s" for 20 seconds, denoting how long the player must wait before opening the chest again. Leave 3rd and 4th lines empty.
+### 1. Unlimited loot chest
+
+Place [Timed] on the first line, then a date interval such as "60m" for 60 minutes or "20s" for 20 seconds, denoting how long the player must wait before opening the chest again. Leave 3rd and 4th lines empty.
 
 ````
 [Timed]
@@ -109,7 +119,9 @@ empty
 empty
 ````
 
-2. Limited: This chest can only be used a limited amount of times and the player must wait the given period between each time opening it. Specify the amount of opens on the 3rd line. Leave the 4th line empty.
+### 2. Loot chest with max opens amount
+
+This chest can only be used a limited amount of times and the player must wait the given period between each time opening it. Specify the amount of opens on the 3rd line. Leave the 4th line empty.
 
 The example below creates a chest that can be open three times by each player, with a day's pause between each loot.
 

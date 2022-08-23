@@ -3,7 +3,7 @@ Hello and welcome to the Winter Wikipedia!
 # Basics
 
 ## Compatibility
-Winter requires Minecraft 1.7.10 to 1.18.x and everything in between.
+Winter requires Minecraft 1.7.10 or newer (and works on everything in between).
 
 ## Installation
 Simply drop Winter to your plugins/ folder and restart. Do not use PlugMan and do not /reload.

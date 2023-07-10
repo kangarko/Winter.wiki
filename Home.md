@@ -3,7 +3,8 @@ Hello and welcome to the Winter Wikipedia!
 # Basics
 
 ## Compatibility
-Winter requires Minecraft 1.7.10 or newer (and works on everything in between).
+Winter requires Minecraft 1.7.10 or newer (and works on everything in between) to the latest version (we update & test the plugin continuously).
+
 Winter works on Spigot or Paper, users reported it being broken on Mohist.
 
 ## Installation

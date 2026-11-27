@@ -1,1 +1,1 @@
-## The documentation has been moved to [docs.mineacademy.org](https://docs.mineacademy.org/winter)
+## The documentation has been moved to [mineacademy.org/docs](https://mineacademy.org/docs/winter)
